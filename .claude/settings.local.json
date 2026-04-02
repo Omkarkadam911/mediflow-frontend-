@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test -d /c/Users/meetc/Downloads/mediflow)",
+      "Bash(npm create vite@latest . -- --template react --yes)",
+      "Bash(npm create vite@latest . -- --template react)"
+    ]
+  }
+}
